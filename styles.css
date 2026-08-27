@@ -1,0 +1,21 @@
+.contenido-inicio{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contenido-inicio h1{
+    font-size: 32px;
+}
+
+.contenido-inicio p{
+    font-size: 18px;
+}
+p{
+    color: #000;
+}
+h3{
+    color: aqua;
+}
+h2{
+    color: rgb(219, 188, 13);
+}
